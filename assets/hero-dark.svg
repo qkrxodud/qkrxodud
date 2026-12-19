@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="박태영 코징, Java Spring 데이터베이스 백엔드 개발자">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#010409"/></linearGradient>
+<radialGradient id="glow" cx=".88" cy="0" r=".55"><stop offset="0" stop-color="rgba(63,185,80,.16)"/><stop offset="1" stop-color="rgba(63,185,80,.16)" stop-opacity="0"/></radialGradient>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.line{opacity:0;animation:fade .45s ease forwards}
+.l1{animation-delay:.25s}.l2{animation-delay:1.05s}.l3{animation-delay:1.85s}.l4{animation-delay:2.65s}.l5{animation-delay:3.45s}
+@keyframes fade{to{opacity:1}}
+.cursor{animation:blink 1.05s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.pulse{animation:pulse 1.9s ease infinite}@keyframes pulse{0%{opacity:1}50%{opacity:.35}100%{opacity:1}}
+.flow{stroke-dasharray:5 7;animation:dash 1.1s linear infinite}@keyframes dash{to{stroke-dashoffset:-24}}
+.ticker{animation:tick 26s linear infinite}@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-760px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.line{opacity:1}}
+</style>
+</defs>
+<rect width="1200" height="460" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="460" rx="18" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="458" rx="17" fill="none" stroke="#30363d"/>
+<text x="56" y="62" class="mono" font-size="15" letter-spacing="3" fill="#3fb950">BACKEND DEVELOPER — JAVA · SPRING · DATABASE</text>
+<text x="54" y="138" font-size="64" font-weight="800" letter-spacing="-2" fill="#f0f6fc">박태영 <tspan fill="#7d8590" font-weight="650">· 코징</tspan></text>
+<text x="56" y="188" font-size="21" fill="#9da7b3">서비스를 만드는 것에서 끝내지 않고,</text>
+<text x="56" y="220" font-size="21" fill="#9da7b3">운영하면서 생기는 문제까지 파고듭니다.</text>
+<text x="56" y="264" font-size="17" fill="#7d8590">트랜잭션 · 동시성 · 인덱스 · 락 · GC — 안쪽을 검증하고 기록합니다.</text>
+<g>
+<rect x="640" y="52" width="504" height="252" rx="14" fill="#0d1117" stroke="#30363d"/>
+<circle cx="668" cy="80" r="6" fill="#30363d"/><circle cx="690" cy="80" r="6" fill="#30363d"/><circle cx="712" cy="80" r="6" fill="#30363d"/>
+<text x="736" y="86" class="mono" font-size="13" fill="#7d8590">~/qkrxodud — operate</text>
+<line x1="640" y1="102" x2="1144" y2="102" stroke="#30363d"/>
+<g class="mono" font-size="17">
+<text class="line l1" x="672" y="142" fill="#f0f6fc"><tspan fill="#3fb950">$</tspan> ./operate --services</text>
+<text class="line l2" x="672" y="182" fill="#9da7b3"><tspan fill="#7d8590">→</tspan> 또렷 <tspan fill="#79c0ff">live</tspan> · local-first</text>
+<text class="line l3" x="672" y="218" fill="#9da7b3"><tspan fill="#7d8590">→</tspan> 내용 <tspan fill="#79c0ff">live</tspan> · privacy by design</text>
+<text class="line l4" x="672" y="254" fill="#9da7b3"><tspan fill="#7d8590">→</tspan> BTC 레이더 <tspan fill="#79c0ff">live</tspan> · daily pipeline</text>
+<text class="line l5" x="672" y="290" fill="#f0f6fc"><tspan fill="#3fb950">$</tspan> </text>
+<rect class="line l5 cursor" x="700" y="274" width="10" height="19" fill="#3fb950"/>
+</g></g>
+<line x1="56" y1="344" x2="1144" y2="344" stroke="#30363d"/>
+<g font-size="16">
+<circle class="pulse" cx="64" cy="378" r="6" fill="#3fb950"/><text x="82" y="384" fill="#f0f6fc">또렷</text><text x="132" y="384" class="mono" font-size="13" fill="#3fb950">LIVE</text>
+<circle class="pulse" cx="252" cy="378" r="6" fill="#3fb950"/><text x="270" y="384" fill="#f0f6fc">내용</text><text x="320" y="384" class="mono" font-size="13" fill="#3fb950">LIVE</text>
+<circle class="pulse" cx="440" cy="378" r="6" fill="#3fb950"/><text x="458" y="384" fill="#f0f6fc">BTC 레이더</text><text x="562" y="384" class="mono" font-size="13" fill="#3fb950">LIVE</text>
+<circle class="pulse" cx="700" cy="378" r="6" fill="#d29922"/><text x="718" y="384" fill="#f0f6fc">running · interview-connect</text><text x="1018" y="384" class="mono" font-size="13" fill="#d29922">BUILDING</text>
+</g>
+<line class="flow" x1="56" y1="410" x2="1144" y2="410" stroke="#3fb950" stroke-width="2" opacity=".55"/>
+<clipPath id="tickclip"><rect x="56" y="420" width="1088" height="24"/></clipPath>
+<g clip-path="url(#tickclip)"><g class="ticker mono" font-size="13" letter-spacing="2" fill="#7d8590">
+<text x="56" y="437">JVM · SPRING · MYSQL · KAFKA · ELASTICSEARCH · PAYMENT SYSTEMS · DOCKER · </text>
+<text x="816" y="437">JVM · SPRING · MYSQL · KAFKA · ELASTICSEARCH · PAYMENT SYSTEMS · DOCKER · </text>
+</g></g>
+</svg>
