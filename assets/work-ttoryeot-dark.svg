@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="300" viewBox="0 0 590 300" role="img" aria-label="또렷 — 책갈피·형광펜·AI 요약 기록을 브라우저 로컬에 저장하는 Chrome 확장 프로그램. 읽은 것이 사라지지 않게, 데이터는 기기 밖으로 나가지 않게.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#010409"/></linearGradient>
+<radialGradient id="glow" cx=".95" cy="0" r=".7"><stop offset="0" stop-color="rgba(63,185,80,.12)"/><stop offset="1" stop-color="rgba(63,185,80,.12)" stop-opacity="0"/></radialGradient>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.line{opacity:0;animation:fade .45s ease forwards}
+.d0{animation-delay:.25s}.d1{animation-delay:.9s}.d2{animation-delay:1.5s}.d3{animation-delay:2.1s}.d4{animation-delay:2.7s}.d5{animation-delay:3.3s}
+@keyframes fade{to{opacity:1}}
+.pulse{animation:pulse 1.9s ease infinite}@keyframes pulse{0%{opacity:1}50%{opacity:.35}100%{opacity:1}}
+.flow{stroke-dasharray:5 7;animation:dash 1.1s linear infinite}@keyframes dash{to{stroke-dashoffset:-24}}
+.cursor{animation:blink 1.05s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.line{opacity:1}}
+</style>
+</defs>
+<rect width="590" height="300" rx="16" fill="url(#bg)"/>
+<rect width="590" height="300" rx="16" fill="url(#glow)"/>
+<rect x="1" y="1" width="588" height="298" rx="15" fill="none" stroke="#30363d"/>
+<text x="40" y="54" class="mono" font-size="15" letter-spacing="3" fill="#7d8590">01</text>
+<rect x="482.88" y="34" width="67.12" height="28" rx="14" fill="none" stroke="#3fb950" stroke-opacity=".5"/>
+<circle class="pulse" cx="498.88" cy="48" r="5" fill="#3fb950"/>
+<text x="510.88" y="53" class="mono" font-size="13" letter-spacing="1" fill="#3fb950">LIVE</text>
+<text x="40" y="112" font-size="30" font-weight="800" letter-spacing="-.5" fill="#f0f6fc">또렷</text>
+<text x="40" y="142" class="mono" font-size="14" fill="#79c0ff">local-first</text>
+<text x="40" y="184" font-size="17" fill="#9da7b3">책갈피·형광펜·AI 요약 기록을 브라우저 로컬에 저장하는 Chrome</text>
+<text x="40" y="211" font-size="17" fill="#9da7b3">확장 프로그램. 읽은 것이 사라지지 않게, 데이터는 기기 밖으로</text>
+<text x="40" y="238" font-size="17" fill="#9da7b3">나가지 않게.</text>
+<line x1="40" y1="248" x2="550" y2="248" stroke="#30363d"/>
+<text x="40" y="278" class="mono" font-size="14" fill="#7d8590"><tspan fill="#3fb950">→</tspan> qkrxodud.github.io/easy-read</text>
+</svg>
